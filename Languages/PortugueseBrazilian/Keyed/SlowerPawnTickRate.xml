@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<SlowerPawnTickRate.PawnTickSlowdownLabel>Redução da taxa de atualização dos personagens:</SlowerPawnTickRate.PawnTickSlowdownLabel>
+	<SlowerPawnTickRate.ApplyToAllPawns>Aplicar em todos os personagens</SlowerPawnTickRate.ApplyToAllPawns>
+	<SlowerPawnTickRate.AllPawnMultiplier>  Fator de redução: {0}x</SlowerPawnTickRate.AllPawnMultiplier>
+
+	<SlowerPawnTickRate.ApplyToSlaves>Aplicar apenas em escravos</SlowerPawnTickRate.ApplyToSlaves>
+	<SlowerPawnTickRate.SlaveMultiplier>  Fator de redução: {0}x</SlowerPawnTickRate.SlaveMultiplier>
+
+	<SlowerPawnTickRate.ApplyToAnimals>Aplicar apenas em animais</SlowerPawnTickRate.ApplyToAnimals>
+	<SlowerPawnTickRate.AnimalMultiplier>  Fator de redução: {0}x</SlowerPawnTickRate.AnimalMultiplier>
+
+	<SlowerPawnTickRate.ExperimentalToggle>Experimental</SlowerPawnTickRate.ExperimentalToggle>
+
+	<SlowerPawnTickRate.ThingSectionLabel>[Experimental] Redução da taxa de atualização das coisas:</SlowerPawnTickRate.ThingSectionLabel>
+	<SlowerPawnTickRate.ApplyToThings>Aplicar em todas as outras coisas</SlowerPawnTickRate.ApplyToThings>
+	<SlowerPawnTickRate.ThingMultiplier>  Fator de redução: {0}x</SlowerPawnTickRate.ThingMultiplier>
+
+	<SlowerPawnTickRate.WorldObjectSectionLabel>[Experimental] Redução da taxa de atualização dos objetos do mundo:</SlowerPawnTickRate.WorldObjectSectionLabel>
+	<SlowerPawnTickRate.ApplyToWorldObjects>Aplicar em todos os objetos do mundo</SlowerPawnTickRate.ApplyToWorldObjects>
+	<SlowerPawnTickRate.WorldObjectMultiplier>  Fator de redução: {0}x</SlowerPawnTickRate.WorldObjectMultiplier>
+
+	<SlowerPawnTickRate.DebugLog>Ativar log de depuração</SlowerPawnTickRate.DebugLog>
+	<SlowerPawnTickRate.ResetButton>Restaurar padrões</SlowerPawnTickRate.ResetButton>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <SlowerPawnTickRate.PawnTickSlowdownLabel>Pawn tick slowdown:</SlowerPawnTickRate.PawnTickSlowdownLabel>
+  <SlowerPawnTickRate.ApplyToAllPawns>Apply to all pawns</SlowerPawnTickRate.ApplyToAllPawns>
+  <SlowerPawnTickRate.AllPawnMultiplier>  Slowdown multiplier: {0}x</SlowerPawnTickRate.AllPawnMultiplier>
+
+  <SlowerPawnTickRate.ApplyToSlaves>Apply only to slaves</SlowerPawnTickRate.ApplyToSlaves>
+  <SlowerPawnTickRate.SlaveMultiplier>  Slowdown multiplier: {0}x</SlowerPawnTickRate.SlaveMultiplier>
+
+  <SlowerPawnTickRate.ApplyToAnimals>Apply only to animals</SlowerPawnTickRate.ApplyToAnimals>
+  <SlowerPawnTickRate.AnimalMultiplier>  Slowdown multiplier: {0}x</SlowerPawnTickRate.AnimalMultiplier>
+  
+  <SlowerPawnTickRate.ExperimentalToggle>Experimental</SlowerPawnTickRate.ExperimentalToggle>
+  
+  <SlowerPawnTickRate.ThingSectionLabel>[Experimental] Things tick slowdown:</SlowerPawnTickRate.ThingSectionLabel>
+  <SlowerPawnTickRate.ApplyToThings>Apply to all other things</SlowerPawnTickRate.ApplyToThings>
+  <SlowerPawnTickRate.ThingMultiplier>  Slowdown Multiplier: {0}</SlowerPawnTickRate.ThingMultiplier>
+
+  <SlowerPawnTickRate.WorldObjectSectionLabel>[Experimental] World objects tick slowdown:</SlowerPawnTickRate.WorldObjectSectionLabel>
+  <SlowerPawnTickRate.ApplyToWorldObjects>Apply to all world objects</SlowerPawnTickRate.ApplyToWorldObjects>
+  <SlowerPawnTickRate.WorldObjectMultiplier>  Slowdown multiplier: {0}x</SlowerPawnTickRate.WorldObjectMultiplier>
+
+  <SlowerPawnTickRate.DebugLog>Enable debug logging</SlowerPawnTickRate.DebugLog>
+  <SlowerPawnTickRate.ResetButton>Reset to Defaults</SlowerPawnTickRate.ResetButton>
+</LanguageData>
