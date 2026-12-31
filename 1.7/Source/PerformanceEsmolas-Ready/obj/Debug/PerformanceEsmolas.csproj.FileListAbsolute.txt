@@ -1,0 +1,9 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ARK - Performance Esmolas\1.6\Assemblies\PerformanceEsmolas.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ARK - Performance Esmolas\1.6\Source\PerformanceEsmolas-Ready\obj\Debug\PerformanceEsmolas.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ARK - Performance Esmolas\1.6\Source\PerformanceEsmolas-Ready\obj\Debug\PerformanceEsmolas.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ARK - Performance Esmolas\1.6\Source\PerformanceEsmolas-Ready\obj\Debug\PerformanceEsmolas.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ARK - Performance Esmolas\1.7\Assemblies\PerformanceEsmolas.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ARK - Performance Esmolas\1.7\Source\PerformanceEsmolas-Ready\obj\Debug\PerformanceEsmolas.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ARK - Performance Esmolas\1.7\Source\PerformanceEsmolas-Ready\obj\Debug\PerformanceEsmolas.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ARK - Performance Esmolas\1.7\Source\PerformanceEsmolas-Ready\obj\Debug\PerformanceEsmolas.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ARK - Performance Esmolas\1.7\Source\PerformanceEsmolas-Ready\bin\PlantSwayFix\PerformanceEsmolas.dll

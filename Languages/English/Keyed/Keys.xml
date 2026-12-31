@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <!-- Settings Menu -->
+  <PerformanceEsmolas>Performance Esmolas</PerformanceEsmolas>
+  
+  <MothballOptimization>Mothball Optimization</MothballOptimization>
+  <MothballOptimizationTooltip>Mothballing a pawn essentially freezes them in time to save performance.\n\nIn the base game, almost any health condition prevents a pawn from being mothballed. A raider that escaped your map with a bad back will consume almost the same tps as your colonists.\n\nThis patch is based on the one from performance fish. It acts as a whitelist to allow mothballing many more pawns with non-lethal conditions (Especially modded ones that the game wasn't prepared to handle).\n\n Large performance increase, but certain slow conditions, like pregnancy and sleeping sickness (for world pawns, not yours), will not progress while mothballed. But who cares? Not me ¯\_(ツ)_/¯</MothballOptimizationTooltip>
+  
+  <MeditationThrottle>Meditation Throttle (Requires restart)</MeditationThrottle>
+  <MeditationThrottleTooltip>Usually meditation is only a minor problem. However, if you have Vanilla Psycasts Expanded (or similar mods), the meditation calculations become too expensive. In that case, activating this will lead to a great performance boost.\n\nYou can still keep it on even without meditation mods without issues, though.</MeditationThrottleTooltip>
+  
+  <IdeoManagerThrottle>World Ideologies Throttle</IdeoManagerThrottle>
+  <IdeoManagerThrottleTooltip>When you have many factions with many mods that add different precepts, rituals and roles, the ideoligion calculations for world factions start to become expensive.\n\nThis toggle throttles world ideoligions to tick at a lower frequency when calculating things related to them.\n\nThis is usually unnoticeable in gameplay but may be best to disable if other factions rituals are relevant for your playthrough.</IdeoManagerThrottleTooltip>
+  
+  <PlantSwayOptimization>Plant Sway Optimization (Requires restart)</PlantSwayOptimization>
+  <PlantSwayOptimizationTooltip>Improves plant swaying performance by skipping swaying calculations for graphics not in use.\n\nUseful even in Desert/Tundras, as the game tries to sway every plant type even when your map has none.</PlantSwayOptimizationTooltip>
+  
+  <StatCacheThrottle>Statistics Cache</StatCacheThrottle>
+  <StatCacheThrottleTooltip>Increases the time the cache of some stats stays relevant. This makes those stats update less frequently. For example: 60 ticks is one second at 1x speed.\n\nYou can add new stats that may be lagging your game if you know what you are doing. You can look them up using performance analyzer.\n\nChanging the cache time adjusts it instantly, but adding or removing a stat requires a restart.</StatCacheThrottleTooltip>
+
+  <BuildingOptimization>Building Tick Optimization</BuildingOptimization>
+  <BuildingOptimizationTooltip>Throttles tick processing for Bioferrite Harvesters, Sleep Accelerators, and Neural Superchargers to run at lower tick frequencies.</BuildingOptimizationTooltip>
+
+  <StaticContainerOptimization>Static Container Optimization (Requires save reload)</StaticContainerOptimization>
+  <StaticContainerOptimizationTooltip>Prevents Outfit Stands and Bookcases from ticking every frame in tickListNormal. Eliminates 100% of tick overhead for stored static items.</StaticContainerOptimizationTooltip>
+
+  <Experimental>Experimental</Experimental>
+  <Debug>Debug</Debug>
+
+  <!-- Initialization Logs -->
+  <IdeoManagerThrottleInitialized>[Performance Esmolas] World ideologies throttle initialized.</IdeoManagerThrottleInitialized>
+  <MothballOptimizationInitialized>[Performance Esmolas] Mothball optimization initialized.</MothballOptimizationInitialized>
+  <MeditationThrottleInitialized>[Performance Esmolas] Meditation throttle initialized.</MeditationThrottleInitialized>
+  <PlantSwayOptimizationInitialized>[Performance Esmolas] Plant swaying optimization initialized.</PlantSwayOptimizationInitialized>
+  <StatCacheThrottleInitialized>[Performance Esmolas] Stats cache initialized.</StatCacheThrottleInitialized>
+  <BuildingOptimizationInitialized>[Performance Esmolas] Building tick optimization initialized.</BuildingOptimizationInitialized>
+  <StaticContainerOptimizationInitialized>[Performance Esmolas] Static container optimization initialized.</StaticContainerOptimizationInitialized>
+
+  <!-- Warnings & Errors -->
+  <MeditationSkillPatchFailed>[Performance Esmolas] Failed to patch Meditation skill learning rate.</MeditationSkillPatchFailed>
+  <MeditationComfortPatchFailed>[Performance Esmolas] Failed to patch Meditation comfort gain.</MeditationComfortPatchFailed>
+  <MeditationJoyPatchFailed>[Performance Esmolas] Failed to patch Meditation joy gain.</MeditationJoyPatchFailed>
+  <MeditationPsyfocusPatchFailed>[Performance Esmolas] Failed to patch Meditation psyfocus gain.</MeditationPsyfocusPatchFailed>
+  <VanillaAnimaGrassPatchFailed>[Performance Esmolas] Failed to patch vanilla Anima grass progress.</VanillaAnimaGrassPatchFailed>
+  <VleAncientAnimaTreeDefMissing>[Performance Esmolas] Found the VLE meditation patch, but its Ancient Anima tree definition is missing.</VleAncientAnimaTreeDefMissing>
+  <MeditationNotifyCleanupFailed>[Performance Esmolas] Could not find the original Notify_Meditated call to remove.</MeditationNotifyCleanupFailed>
+  
+  <!-- Event Labels -->
+  <InitializingPlantSwayOptimization>Initializing plant sway optimization lists</InitializingPlantSwayOptimization>
+  
+  <!-- Dynamic Messages -->
+  <RevertedPawns>[Performance Esmolas] Reverted {0} pawns from mothball state due to patch disable.</RevertedPawns>
+  <StatCacheThrottling>Change Cache Settings</StatCacheThrottling>
+  <Ticks>Ticks</Ticks>
+  <Days>Days</Days>
+  <Hours>Hours</Hours>
+  <AddStat>Add Stat</AddStat>
+  <ResetToDefaults>Reset to defaults</ResetToDefaults>
+  <DeleteStat>Delete</DeleteStat>
+  <AddStatPrompt>Enter stat name</AddStatPrompt>
+
+  <!-- Stat Labels -->
+  <DeteriorationRate>DeteriorationRate</DeteriorationRate>
+  <Beauty>Beauty</Beauty>
+  <BedRestEffectiveness>BedRestEffectiveness</BedRestEffectiveness>
+  <ResearchSpeed>ResearchSpeed</ResearchSpeed>
+  <WorkSpeedGlobal>WorkSpeedGlobal</WorkSpeedGlobal>
+  <ComfyTemperatureMin>ComfyTemperatureMin</ComfyTemperatureMin>
+  <ComfyTemperatureMax>ComfyTemperatureMax</ComfyTemperatureMax>
+  <MentalBreakThreshold>MentalBreakThreshold</MentalBreakThreshold>
+  <MoveSpeed>MoveSpeed</MoveSpeed>
+  <Insulation_Cold>Insulation_Cold</Insulation_Cold>
+  <Insulation_Heat>Insulation_Heat</Insulation_Heat>
+  <WorkTableWorkSpeedFactor>WorkTableWorkSpeedFactor</WorkTableWorkSpeedFactor>
+  <WastepacksPerRecharge>WastepacksPerRecharge</WastepacksPerRecharge>
+  <MeleeDamageFactor>MeleeDamageFactor</MeleeDamageFactor>
+  <DoorOpenSpeed>DoorOpenSpeed</DoorOpenSpeed>
+  <MaxNutrition>MaxNutrition</MaxNutrition>
+  <MarketValueIgnoreHp>MarketValueIgnoreHp</MarketValueIgnoreHp>
+  <BeautyOutdoors>BeautyOutdoors</BeautyOutdoors>
+  <PainShockThreshold>PainShockThreshold</PainShockThreshold>
+  <MechFormingSpeed>MechFormingSpeed</MechFormingSpeed>
+  <MechBandwidth>MechBandwidth</MechBandwidth>
+  <TerrorSource>TerrorSource</TerrorSource>
+  <VacuumResistance>VacuumResistance</VacuumResistance>
+  <PsychicSensitivity>PsychicSensitivity</PsychicSensitivity>
+</LanguageData>

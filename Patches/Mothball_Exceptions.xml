@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/HediffDef[defName="BloodRot"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/HediffDef[defName="BloodRot"]/allowMothballIfLowPriorityWorldPawn</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/HediffDef[defName="BloodRot"]/allowMothballIfLowPriorityWorldPawn</xpath>
+        <value>
+          <allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/HediffDef[defName="BloodRot"]</xpath>
+        <value>
+          <allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/HediffDef[defName="SleepingSickness"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/HediffDef[defName="SleepingSickness"]/allowMothballIfLowPriorityWorldPawn</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/HediffDef[defName="SleepingSickness"]/allowMothballIfLowPriorityWorldPawn</xpath>
+        <value>
+          <allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/HediffDef[defName="SleepingSickness"]</xpath>
+        <value>
+          <allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>

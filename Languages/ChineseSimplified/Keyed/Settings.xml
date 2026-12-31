@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AMO_SettingsCategory>建筑菜单优化</AMO_SettingsCategory>
+
+  <!-- 分区标题 -->
+  <AMO_SectionPerformance>性能优化</AMO_SectionPerformance>
+  <AMO_SectionCacheTuning>缓存调优</AMO_SectionCacheTuning>
+  <AMO_SectionPagination>分页</AMO_SectionPagination>
+  <AMO_SectionExperimental>实验性优化</AMO_SectionExperimental>
+  <AMO_SectionDebug>调试</AMO_SectionDebug>
+
+  <!-- 优化开关 -->
+  <AMO_CacheVisibility>缓存可见性检查</AMO_CacheVisibility>
+  <AMO_CacheVisibilityDesc>缓存建筑设计器的研究/前置/PlaceWorker可见性检查。影响最大的优化项。</AMO_CacheVisibilityDesc>
+  <AMO_CacheGizmoGrid>缓存按钮排序</AMO_CacheGizmoGrid>
+  <AMO_CacheGizmoGridDesc>缓存按钮的排序结果，避免每帧重新排序。</AMO_CacheGizmoGridDesc>
+  <AMO_CacheLabels>缓存标签文本</AMO_CacheLabels>
+  <AMO_CacheLabelsDesc>缓存标签字符串，避免每帧分配内存。</AMO_CacheLabelsDesc>
+  <AMO_CacheIconColor>缓存图标颜色</AMO_CacheIconColor>
+  <AMO_CacheIconColorDesc>缓存图标绘制颜色，避免每帧查找意识形态/材料颜色。</AMO_CacheIconColorDesc>
+  <AMO_CacheStuffDef>缓存材料查找</AMO_CacheStuffDef>
+  <AMO_CacheStuffDefDesc>缓存默认材料查找，避免每帧遍历所有资源。</AMO_CacheStuffDefDesc>
+  <AMO_CacheTextMeasure>缓存文字测量</AMO_CacheTextMeasure>
+  <AMO_CacheTextMeasureDesc>缓存Text.CalcHeight/CalcSize的结果，避免昂贵的Unity文字排版调用。</AMO_CacheTextMeasureDesc>
+
+  <!-- 缓存调优 -->
+  <AMO_VisibilityCacheMaxAge>可见性缓存最大存活tick: {0}</AMO_VisibilityCacheMaxAge>
+  <AMO_StuffDefCacheMaxAge>材料缓存最大存活tick: {0}</AMO_StuffDefCacheMaxAge>
+
+  <!-- 建筑菜单分页（子菜单） -->
+  <AMO_EnablePagination>为建筑菜单（子菜单）启用分页</AMO_EnablePagination>
+  <AMO_EnablePaginationDesc>将建筑数量多的建筑子菜单拆分为多页显示，而非一次性全部显示。</AMO_EnablePaginationDesc>
+  <AMO_ItemsPerPage>每页建筑数: {0}</AMO_ItemsPerPage>
+  <AMO_ShowPageNumbers>显示页码</AMO_ShowPageNumbers>
+  <AMO_PageGizmoDesc>切换到下一页建筑。</AMO_PageGizmoDesc>
+
+  <!-- 建筑菜单分页（主菜单） -->
+  <AMO_EnableCategoryPagination>为建筑菜单（主菜单）启用分页</AMO_EnableCategoryPagination>
+  <AMO_EnableCategoryPaginationDesc>将建筑主菜单按钮拆分为多页显示，而非一次性全部显示。</AMO_EnableCategoryPaginationDesc>
+  <AMO_CategoriesPerPage>每页按钮数: {0}</AMO_CategoriesPerPage>
+  <AMO_CategoryPage>切换分页 {0}/{1} </AMO_CategoryPage>
+
+  <!-- 实验性优化 -->
+  <AMO_ExperimentalDevModeOnly>启用开发者模式以访问实验性设置。</AMO_ExperimentalDevModeOnly>
+  <AMO_ShowExperimentalButton>显示实验性功能</AMO_ShowExperimentalButton>
+  <AMO_ExperimentalWarning>这些功能还未经过充分测试，可能会出现意料之外的问题。</AMO_ExperimentalWarning>
+  <AMO_AmortizedVisibility>分帧可见性检查</AMO_AmortizedVisibility>
+  <AMO_AmortizedVisibilityDesc>将可见性重算分散到多帧执行。对过期的缓存条目返回旧值，每帧只刷新一小批。以轻微的可见性更新延迟为代价，消除单帧计算峰值。</AMO_AmortizedVisibilityDesc>
+  <AMO_VisibilityBatchSize>每帧可见性刷新批量: {0}</AMO_VisibilityBatchSize>
+  <AMO_CacheGizmoGrouping>缓存Gizmo分组</AMO_CacheGizmoGrouping>
+  <AMO_CacheGizmoGroupingDesc>建筑按钮的分组状态未变化时复用分组结果。遇到自定义分组行为时使用原版计算。修改立即生效。</AMO_CacheGizmoGroupingDesc>
+  <AMO_EventDrivenInvalidation>事件驱动缓存失效</AMO_EventDrivenInvalidation>
+  <AMO_EventDrivenInvalidationDesc>在难度变更、异变等级变化、隐藏物品发现后刷新可见性。其他变化仍由缓存到期检查兜底。修改立即生效。</AMO_EventDrivenInvalidationDesc>
+  <AMO_CacheGizmoWidth>缓存Gizmo宽度</AMO_CacheGizmoWidth>
+  <AMO_CacheGizmoWidthDesc>同一帧内可用宽度相同时复用可变宽度按钮的计算结果。普通固定宽度按钮使用原有计算。修改立即生效。</AMO_CacheGizmoWidthDesc>
+
+  <!-- 调试 -->
+  <AMO_DebugMode>显示缓存统计叠加层</AMO_DebugMode>
+  <AMO_DebugModeDesc>在建筑菜单中显示缓存命中/未命中率，用于调试。</AMO_DebugModeDesc>
+  <AMO_ClearAllCaches>清除所有缓存</AMO_ClearAllCaches>
+  <AMO_CachesCleared>所有缓存已清除。</AMO_CachesCleared>
+</LanguageData>

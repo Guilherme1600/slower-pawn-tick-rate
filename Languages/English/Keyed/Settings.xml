@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AMO_SettingsCategory>Architect Menu Optimizer</AMO_SettingsCategory>
+
+  <!-- Section headers -->
+  <AMO_SectionPerformance>Performance Optimizations</AMO_SectionPerformance>
+  <AMO_SectionCacheTuning>Cache Tuning</AMO_SectionCacheTuning>
+  <AMO_SectionPagination>Pagination</AMO_SectionPagination>
+  <AMO_SectionExperimental>Experimental Optimizations</AMO_SectionExperimental>
+  <AMO_SectionDebug>Debug</AMO_SectionDebug>
+
+  <!-- Optimization toggles -->
+  <AMO_CacheVisibility>Cache visibility checks</AMO_CacheVisibility>
+  <AMO_CacheVisibilityDesc>Cache research/prerequisite/PlaceWorker visibility checks for building designators. Highest impact optimization.</AMO_CacheVisibilityDesc>
+  <AMO_CacheGizmoGrid>Cache button sorting</AMO_CacheGizmoGrid>
+  <AMO_CacheGizmoGridDesc>Cache the sorted order of buttons to avoid re-sorting every frame.</AMO_CacheGizmoGridDesc>
+  <AMO_CacheLabels>Cache label text</AMO_CacheLabels>
+  <AMO_CacheLabelsDesc>Cache label strings to avoid per-frame memory allocation.</AMO_CacheLabelsDesc>
+  <AMO_CacheIconColor>Cache icon colors</AMO_CacheIconColor>
+  <AMO_CacheIconColorDesc>Cache icon draw colors to avoid per-frame ideology/material color lookups.</AMO_CacheIconColorDesc>
+  <AMO_CacheStuffDef>Cache material lookups</AMO_CacheStuffDef>
+  <AMO_CacheStuffDefDesc>Cache default material lookups to avoid enumerating all resources every frame.</AMO_CacheStuffDefDesc>
+  <AMO_CacheTextMeasure>Cache text measurements</AMO_CacheTextMeasure>
+  <AMO_CacheTextMeasureDesc>Cache Text.CalcHeight/CalcSize results to avoid expensive Unity text layout calls.</AMO_CacheTextMeasureDesc>
+
+  <!-- Cache tuning -->
+  <AMO_VisibilityCacheMaxAge>Visibility cache max age (ticks): {0}</AMO_VisibilityCacheMaxAge>
+  <AMO_StuffDefCacheMaxAge>Material cache max age (ticks): {0}</AMO_StuffDefCacheMaxAge>
+
+  <!-- Building submenu pagination -->
+  <AMO_EnablePagination>Enable pagination for building submenu</AMO_EnablePagination>
+  <AMO_EnablePaginationDesc>Split building submenus with many buildings into pages instead of showing all at once.</AMO_EnablePaginationDesc>
+  <AMO_ItemsPerPage>Buildings per page: {0}</AMO_ItemsPerPage>
+  <AMO_PageGizmoDesc>Switch to the next page of buildings.</AMO_PageGizmoDesc>
+
+  <!-- Building main menu pagination -->
+  <AMO_EnableCategoryPagination>Enable pagination for building main menu</AMO_EnableCategoryPagination>
+  <AMO_EnableCategoryPaginationDesc>Split the building main menu buttons into pages instead of showing all at once.</AMO_EnableCategoryPaginationDesc>
+  <AMO_CategoriesPerPage>Buttons per page: {0}</AMO_CategoriesPerPage>
+  <AMO_CategoryPage>Next page {0}/{1} </AMO_CategoryPage>
+
+  <!-- Experimental optimizations -->
+  <AMO_ExperimentalDevModeOnly>Enable developer mode to access experimental settings.</AMO_ExperimentalDevModeOnly>
+  <AMO_ShowExperimentalButton>Show experimental features</AMO_ShowExperimentalButton>
+  <AMO_ExperimentalWarning>These features have not been thoroughly tested and may produce unexpected issues.</AMO_ExperimentalWarning>
+  <AMO_AmortizedVisibility>Amortized visibility checks</AMO_AmortizedVisibility>
+  <AMO_AmortizedVisibilityDesc>Spread visibility recalculation across multiple frames. Returns stale cached values for expired entries and refreshes a small batch each frame. Reduces per-frame spikes at the cost of slightly delayed visibility updates.</AMO_AmortizedVisibilityDesc>
+  <AMO_VisibilityBatchSize>Visibility batch size per frame: {0}</AMO_VisibilityBatchSize>
+  <AMO_CacheGizmoGrouping>Cache gizmo grouping</AMO_CacheGizmoGrouping>
+  <AMO_CacheGizmoGroupingDesc>Reuse building button groups while their grouping state is unchanged. Custom grouping behavior falls back to the original calculation. Changes take effect immediately.</AMO_CacheGizmoGroupingDesc>
+  <AMO_EventDrivenInvalidation>Event-driven cache invalidation</AMO_EventDrivenInvalidation>
+  <AMO_EventDrivenInvalidationDesc>Refresh visibility after difficulty changes, anomaly level changes, and hidden item discoveries. Cache expiry remains a fallback for other changes. Changes take effect immediately.</AMO_EventDrivenInvalidationDesc>
+  <AMO_CacheGizmoWidth>Cache gizmo width</AMO_CacheGizmoWidth>
+  <AMO_CacheGizmoWidthDesc>Reuse variable button widths within a frame for the same available width. Standard fixed-width buttons use their original calculation. Changes take effect immediately.</AMO_CacheGizmoWidthDesc>
+
+  <!-- Debug -->
+  <AMO_DebugMode>Show cache statistics overlay</AMO_DebugMode>
+  <AMO_DebugModeDesc>Display cache hit/miss rates in the architect menu for debugging.</AMO_DebugModeDesc>
+  <AMO_ClearAllCaches>Clear All Caches</AMO_ClearAllCaches>
+  <AMO_CachesCleared>All caches cleared.</AMO_CachesCleared>
+</LanguageData>

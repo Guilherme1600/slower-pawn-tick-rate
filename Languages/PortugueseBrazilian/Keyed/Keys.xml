@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <PerformanceEsmolas>Performance Esmolas</PerformanceEsmolas>
+  
+  <MothballOptimization>Otimização de personagens do mundo</MothballOptimization>
+  <MothballOptimizationTooltip>Colocar um personagem em hibernação essencialmente o congela no tempo para poupar processamento.\n\nNo jogo base, quase qualquer condição de saúde impede que isso aconteça. Um inimigo que fugiu do mapa com dor nas costas continuará consumindo quase tanto TPS quanto seus próprios personagens.\n\nEste patch (baseado no Performance Fish) funciona permitindo a hibernação de personagens com condições não letais (especialmente aquelas de mods que o jogo original não consegue gerenciar bem).\n\nOferece um grande ganho de desempenho, mas note que condições lentas (como gravidez ou doença do sono) em personagens fora do seu mapa (de outras facções) não progredirão enquanto estiverem hibernando. Mas quem se importa? Eu não ¯\_(ツ)_/¯</MothballOptimizationTooltip>
+  
+  <MeditationThrottle>Frequência de meditação (Precisa reiniciar)</MeditationThrottle>
+  <MeditationThrottleTooltip>Normalmente, a meditação não pesa muito no jogo. Porém, com o Vanilla Psycasts Expanded (ou similares), os cálculos de meditação tornam-se pesadíssimos. Ativar esta opção garante um ganho considerável de desempenho nesses casos.\n\Mas você pode deixar essa opção ativada mesmo sem mods de meditação sem causar problemas.</MeditationThrottleTooltip>
+  
+  <IdeoManagerThrottle>Frequência de ideologias alheias</IdeoManagerThrottle>
+  <IdeoManagerThrottleTooltip>Quando há muitas facções e mods que adicionam crenças, rituais e cargos, o processamento das ideologias começa a pesar.\n\nEsta opção reduz a frequência com que o jogo processa dados de ideologias de outras facções.\n\nIsso geralmente é imperceptível, mas pode ser desativado caso rituais de outras facções sejam cruciais para sua partida.</IdeoManagerThrottleTooltip>
+  
+  <PlantSwayOptimization>Otimização do movimento das plantas (Precisa reiniciar)</PlantSwayOptimization>
+  <PlantSwayOptimizationTooltip>Melhora o desempenho do jogo ao ignorar cálculos de movimento para plantas que não estão visíveis na tela.\n\nÚtil até em Desertos e Tundras, já que o jogo tenta processar o movimento de cada tipo de planta mesmo que o mapa não possua nenhuma.</PlantSwayOptimizationTooltip>
+  
+  <StatCacheThrottle>Armazenamento de Estatísticas (Precisa reiniciar)</StatCacheThrottle>
+  <StatCacheThrottleTooltip>Aumenta o tempo que o armazenamento de algumas estatísticas permanece válido. Isso faz com que essas estatísticas sejam atualizadas com menos frequência. Por exemplo: 60 ticks equivalem a um segundo na velocidade 1x.\n\nSe você souber o que está fazendo, você pode adicionar novas estatísticas que possam estar deixando seu jogo mais lento. Performance analyzer vai te dizer o nome e o impacto.\n\nA alteração do tempo de cache é aplicada instantaneamente, mas adicionar ou remover uma estatística requer a reinicialização do jogo.\n\nTambém implementa o método do Performance Fish para buscas abstratas, tornando algumas chamadas de estatísticas muito mais rápidas.</StatCacheThrottleTooltip>
+
+  <BuildingOptimization>Otimização de Construções</BuildingOptimization>
+  <BuildingOptimizationTooltip>Reduz a frequência de processamento das Colheitadeiras de Bioferrita, Aceleradores de Sono e Supercarregadores Neurais.</BuildingOptimizationTooltip>
+
+  <StaticContainerOptimization>Otimização de Recipientes Estáticos (Precisa recarregar a partida)</StaticContainerOptimization>
+  <StaticContainerOptimizationTooltip>Impede que manequins de roupas e estantes de livros processem ticks a cada quadro na tickListNormal. Elimina 100% do consumo de processamento de itens estáticos armazenados.</StaticContainerOptimizationTooltip>
+
+  <Experimental>Experimental</Experimental>
+  <Debug>Depuração</Debug>
+
+  <IdeoManagerThrottleInitialized>[Performance Esmolas] Controle de ideologias inicializado.</IdeoManagerThrottleInitialized>
+  <MothballOptimizationInitialized>[Performance Esmolas] Otimização de hibernação de personagens(mothball) inicializada.</MothballOptimizationInitialized>
+  <MeditationThrottleInitialized>[Performance Esmolas] Controle de meditação inicializado.</MeditationThrottleInitialized>
+  <PlantSwayOptimizationInitialized>[Performance Esmolas] Otimização do movimento das plantas inicializada.</PlantSwayOptimizationInitialized>
+  <StatCacheThrottleInitialized>[Performance Esmolas] Controle de armazenamento de estatísticas inicializado.</StatCacheThrottleInitialized>
+  <BuildingOptimizationInitialized>[Performance Esmolas] Otimização de construções inicializada.</BuildingOptimizationInitialized>
+  <StaticContainerOptimizationInitialized>[Performance Esmolas] Otimização de recipientes estáticos inicializada.</StaticContainerOptimizationInitialized>
+
+  <MeditationSkillPatchFailed>[Performance Esmolas] Falha ao aplicar patch na taxa de aprendizado de meditação.</MeditationSkillPatchFailed>
+  <MeditationComfortPatchFailed>[Performance Esmolas] Falha ao aplicar patch no ganho de conforto por meditação.</MeditationComfortPatchFailed>
+  <MeditationJoyPatchFailed>[Performance Esmolas] Falha ao aplicar patch no ganho de diversão por meditação.</MeditationJoyPatchFailed>
+  <MeditationPsyfocusPatchFailed>[Performance Esmolas] Falha ao aplicar patch no ganho de poder psíquico por meditação.</MeditationPsyfocusPatchFailed>
+  <VanillaAnimaGrassPatchFailed>[Performance Esmolas] Falha ao aplicar o patch no progresso da grama da árvore anima original.</VanillaAnimaGrassPatchFailed>
+  <VleAncientAnimaTreeDefMissing>[Performance Esmolas] O patch de meditação do VLE foi encontrado, mas a definição da árvore anima ancestral está ausente.</VleAncientAnimaTreeDefMissing>
+  <MeditationNotifyCleanupFailed>[Performance Esmolas] Não foi possível encontrar a chamada original de Notify_Meditated para removê-la.</MeditationNotifyCleanupFailed>
+  
+  <InitializingPlantSwayOptimization>Inicializando listas de otimização do movimento das plantas</InitializingPlantSwayOptimization>
+  
+  <RevertedPawns>[Performance Esmolas] {0} personagens foram retirados da hibernação devido à desativação do patch.</RevertedPawns>
+  <StatCacheThrottling>Alterar Configurações de Cache</StatCacheThrottling>
+  <Ticks>Ticks</Ticks>
+  <Days>Dias</Days>
+  <Hours>Horas</Hours>
+  <AddStat>Adicionar estatística</AddStat>
+  <ResetToDefaults>Resetar para padrões</ResetToDefaults>
+  <DeleteStat>Deletar</DeleteStat>
+  <AddStatPrompt>Nome da estatística</AddStatPrompt>
+
+  <DeteriorationRate>DeteriorationRate</DeteriorationRate>
+  <Beauty>Beauty</Beauty>
+  <BedRestEffectiveness>BedRestEffectiveness</BedRestEffectiveness>
+  <ResearchSpeed>ResearchSpeed</ResearchSpeed>
+  <WorkSpeedGlobal>WorkSpeedGlobal</WorkSpeedGlobal>
+  <ComfyTemperatureMin>ComfyTemperatureMin</ComfyTemperatureMin>
+  <ComfyTemperatureMax>ComfyTemperatureMax</ComfyTemperatureMax>
+  <MentalBreakThreshold>MentalBreakThreshold</MentalBreakThreshold>
+  <MoveSpeed>MoveSpeed</MoveSpeed>
+  <Insulation_Cold>Insulation_Cold</Insulation_Cold>
+  <Insulation_Heat>Insulation_Heat</Insulation_Heat>
+  <WorkTableWorkSpeedFactor>WorkTableWorkSpeedFactor</WorkTableWorkSpeedFactor>
+  <WastepacksPerRecharge>WastepacksPerRecharge</WastepacksPerRecharge>
+  <MeleeDamageFactor>MeleeDamageFactor</MeleeDamageFactor>
+  <DoorOpenSpeed>DoorOpenSpeed</DoorOpenSpeed>
+  <MaxNutrition>MaxNutrition</MaxNutrition>
+  <MarketValueIgnoreHp>MarketValueIgnoreHp</MarketValueIgnoreHp>
+  <BeautyOutdoors>BeautyOutdoors</BeautyOutdoors>
+  <PainShockThreshold>PainShockThreshold</PainShockThreshold>
+  <MechFormingSpeed>MechFormingSpeed</MechFormingSpeed>
+  <MechBandwidth>MechBandwidth</MechBandwidth>
+  <TerrorSource>TerrorSource</TerrorSource>
+  <VacuumResistance>VacuumResistance</VacuumResistance>
+  <PsychicSensitivity>PsychicSensitivity</PsychicSensitivity>
+</LanguageData>
